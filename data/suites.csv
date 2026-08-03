@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","157","Deve remover um Produto do Carrinho interceptando a resposta da requisição com sucesso","","2026-08-03","passed","2026-08-03","","Deve remover um Produto do Carrinho","",""
+"","2803","Deve adicionar Produto ao Carrinho interceptando a resposta da requisição com sucesso","","2026-08-03","passed","2026-08-03","","Deve adicionar produto ao Carrinho","",""
+"","351","Deve remover um Produto do Carrino interceptando a resposta da requisição","","2023-04-29","passed","2023-04-29","","Deve atualizar um Produto no Carrinho","",""
+"","2074","Deve reduzir a Qtde. de um Produto no Carrinho interceptando a resposta da requisição com sucesso","","2026-08-03","passed","2026-08-03","","Deve atualizar um Produto no Carrinho","",""
+"","304","Deve alterar a qtde. de um Produto no Carrinho interceptando a resposta da requisição","","2023-04-29","passed","2023-04-29","","Deve atualizar um Produto no Carrinho","",""
+"","5034","Deve adicionar Produto ao Carrinho com sucesso interceptando a resposta da requisição","","2023-04-29","passed","2023-04-29","","Deve adicionar produto ao Carrinho","",""
+"","6733","Deve aumentar a Qtde. de um Produto no Carrinho interceptando a resposta da requisição com sucesso","","2026-08-03","passed","2026-08-03","","Deve atualizar um Produto no Carrinho","",""
