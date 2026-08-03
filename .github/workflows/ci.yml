@@ -1,5 +1,4 @@
-cat > .github/workflows/ci.yml << 'EOF'
-name: Executar Testes e Publicar Relatório
+name: CI Testes Cypress
 
 on:
   push:
@@ -12,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout do repositório
+      - name: Checkout do repositorio
         uses: actions/checkout@v3
 
       - name: Configurar Node.js
@@ -20,24 +19,23 @@ jobs:
         with:
           node-version: 18
 
-      - name: Instalar dependências
+      - name: Instalar dependencias
         run: npm install
 
       - name: Executar testes Cypress com Allure
         run: npm run test:allure
         continue-on-error: true
 
-      - name: Gerar relatório Allure
+      - name: Gerar relatorio Allure
         uses: simple-elf/allure-report-action@master
         with:
           allure_results: allure-results
           allure_report: allure-report
           allure_history: allure-history
 
-      - name: Publicar relatório no GitHub Pages
+      - name: Publicar relatorio no GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
           publish_dir: allure-report
-EOF
